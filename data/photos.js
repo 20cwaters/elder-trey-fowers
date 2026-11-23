@@ -10,6 +10,23 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-14-49", src: "photos/album-2026-09-14-49.jpg", date: "2026-09-14",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-09-14-50", src: "photos/album-2026-09-14-50.jpg", date: "2026-09-14",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-09-14-51", src: "photos/album-2026-09-14-51.jpg", date: "2026-09-14",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-09-14-52", src: "photos/album-2026-09-14-52.jpg", date: "2026-09-14",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-09-14-53", src: "photos/album-2026-09-14-53.jpg", date: "2026-09-14",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-09-14-37", src: "photos/album-2026-09-14-37.jpg", date: "2026-09-14",
     caption: "", location: "Mexico CCM",
     letterId: "" },
