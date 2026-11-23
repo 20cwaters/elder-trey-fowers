@@ -10,6 +10,27 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-11-09-1", src: "photos/album-2026-11-09-1.jpg", date: "2026-11-09",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-11-09-2", src: "photos/album-2026-11-09-2.jpg", date: "2026-11-09",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-11-09-3", src: "photos/album-2026-11-09-3.jpg", date: "2026-11-09",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-11-09-4", src: "photos/album-2026-11-09-4.jpg", date: "2026-11-09",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-11-09-5", src: "photos/album-2026-11-09-5.jpg", date: "2026-11-09",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-11-09-video-1", video: "9256709e28020a6157c209ed4b8b594b", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/9256709e28020a6157c209ed4b8b594b/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/9256709e28020a6157c209ed4b8b594b/iframe", date: "2026-11-09",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-11-05-1", src: "photos/album-2026-11-05-1.jpg", date: "2026-11-05",
     caption: "", location: "Mexico CCM",
     letterId: "" },
