@@ -10,6 +10,18 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-01-25", src: "photos/album-2026-09-01-25.jpg", date: "2026-09-01",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-09-01-26", src: "photos/album-2026-09-01-26.jpg", date: "2026-09-01",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+  { id: "album-2026-09-01-video-7", video: "87911adf29a10c35dad3d12a216fa682", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/87911adf29a10c35dad3d12a216fa682/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/87911adf29a10c35dad3d12a216fa682/iframe", date: "2026-09-01",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-09-01-13", src: "photos/album-2026-09-01-13.jpg", date: "2026-09-01",
     caption: "", location: "Mexico CCM",
     letterId: "" },
