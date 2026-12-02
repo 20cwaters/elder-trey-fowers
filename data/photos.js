@@ -9,6 +9,11 @@
 
 window.PHOTOS = [
 
+  // ---- From his Google Photos album (found 2026-12-02) ----
+  { id: "album-2026-11-23-1", src: "photos/album-2026-11-23-1.jpg", date: "2026-11-23",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+
   // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-11-16-video-1", video: "80f1130438f41092c5488850eb582923", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/80f1130438f41092c5488850eb582923/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/80f1130438f41092c5488850eb582923/iframe", date: "2026-11-16",
