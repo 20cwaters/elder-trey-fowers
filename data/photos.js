@@ -10,6 +10,11 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-12-11) ----
+  { id: "album-2026-11-30-1", src: "photos/album-2026-11-30-1.jpg", date: "2026-11-30",
+    caption: "", location: "Mexico CCM",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-12-11) ----
   { id: "album-2026-11-25-1", src: "photos/album-2026-11-25-1.jpg", date: "2026-11-25",
     caption: "", location: "Mexico CCM",
     letterId: "" },
